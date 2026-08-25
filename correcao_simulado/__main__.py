@@ -1,7 +1,3 @@
-"""Ponto de entrada da aplicacao (python -m correcao_simulado)."""
-
-from __future__ import annotations
-
 from .config import configure_logging, load_settings
 from .correction import compute_results
 from .loader import load_gabarito, load_respostas

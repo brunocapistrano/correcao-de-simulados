@@ -1,7 +1,3 @@
-"""Configuração da aplicação: caminhos de entrada e logging."""
-
-from __future__ import annotations
-
 import logging
 import os
 from dataclasses import dataclass
