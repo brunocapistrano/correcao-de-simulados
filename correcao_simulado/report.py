@@ -1,7 +1,3 @@
-"""Apresentacao dos resultados no terminal via logger."""
-
-from __future__ import annotations
-
 import logging
 
 logger = logging.getLogger(__name__)
