@@ -1,18 +1,9 @@
-# Ambiente virtual
 venv/
-
-# Arquivos Python gerados
 __pycache__/
 *.py[cod]
 *.egg-info/
-
-# Variáveis de ambiente
 .env
-
-# Cache de testes
 .pytest_cache/
 .cache/
-
-# IDE
 .idea/
 .vscode/
